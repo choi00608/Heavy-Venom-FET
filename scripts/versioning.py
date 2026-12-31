@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def fingerprint(root):
-    files = [root / name for name in ("CMakeLists.txt", "scripts/versioning.py", "scripts/package.py")]
+    files = [root / name for name in ("CMakeLists.txt", "LICENSE", "scripts/versioning.py", "scripts/package.py")]
     for sdk in (root / "vendor").glob("JUCE-*"):
         files.extend([sdk / "CMakeLists.txt", sdk / "LICENSE.md"])
         for folder in ("modules", "extras/Build"):

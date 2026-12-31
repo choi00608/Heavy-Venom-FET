@@ -4,11 +4,11 @@
 
 1176 스타일의 모노·스테레오 FET 컴프레서입니다.
 
-**v1.0.0 · macOS 12 이상 · Apple Silicon / Intel · AU / VST3 / Standalone**
+**v1.0.2 · macOS 12 이상 · Apple Silicon / Intel · AU / VST3 / Standalone**
 
-[전체 설치용 PKG](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.0/HeavyVenomFET-1.0.0-macOS-Universal.pkg) · [개별 설치용 tar.gz](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.0/HeavyVenomFET-1.0.0-macOS-Universal.tar.gz) · [SHA-256](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.0/SHA256SUMS.txt) · [설치 안내](docs/installation.md)
+[전체 설치용 PKG](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.2/HeavyVenomFET-1.0.2-macOS-Universal.pkg) · [개별 설치용 tar.gz](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.2/HeavyVenomFET-1.0.2-macOS-Universal.tar.gz) · [SHA-256](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.2/SHA256SUMS.txt) · [설치 안내](docs/installation.md)
 
-[![Heavy Venom FET 1.0.0 기본 화면](docs/images/overview.png)](docs/images/retina.png)
+[![Heavy Venom FET 1.0.2 기본 화면](docs/images/overview.png)](docs/images/retina.png)
 
 ## 기능
 
@@ -32,3 +32,5 @@
 
 - 자체 코드와 문서 — [MIT 라이선스](LICENSE)
 - JUCE 9.0.5 — AGPLv3 또는 JUCE 상용 라이선스. [JUCE 및 외부 구성 요소 고지](THIRD_PARTY_NOTICES.md)
+
+1.0.2 빌드부터 세 형식의 고지 파일은 각 번들의 `Contents/Resources/`에 있습니다. [외부 라이브러리 라이선스 전문](packaging/resources/THIRD-PARTY-LICENSES.txt)

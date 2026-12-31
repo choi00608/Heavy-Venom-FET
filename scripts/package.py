@@ -26,7 +26,19 @@ def files(base):
     return {p.relative_to(base): p.read_bytes() for p in base.rglob('*') if p.is_file()}
 
 
+notices = {
+    'LICENSE': root / 'LICENSE',
+    'JUCE-LICENSE.md': root / 'vendor/JUCE-9.0.5/LICENSE.md',
+    'AGPL-3.0.txt': root / 'packaging/resources/AGPL-3.0.txt',
+    'THIRD-PARTY-LICENSES.txt': root / 'packaging/resources/THIRD-PARTY-LICENSES.txt',
+}
+
+
 def verify(p):
+    for name, original in notices.items():
+        data = (p / 'Contents/Resources' / name).read_bytes()
+        if not data or data != original.read_bytes():
+            raise ValueError(f'{p}: missing or outdated {name}')
     run('codesign', '--verify', '--deep', '--strict', p)
     for arch in ('arm64', 'x86_64'):
         run('lipo', p / 'Contents/MacOS' / product, '-verify_arch', arch)

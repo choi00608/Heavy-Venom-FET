@@ -25,7 +25,7 @@ sh scripts/setup_juce.sh /path/to/JUCE-9.0.5.tar.gz
 
 ## 산출물과 점검
 
-`build.noindex/FET1176_artefacts/Release/` 아래 AU, VST3, Standalone 폴더에 각 번들이 생성됩니다. 빌드는 설치된 번들을 교체하지 않습니다. CTest의 dynamics, sidechain, presets, external, versioning은 DSP, 검출 필터, 상태 복원, 외부 입력, 버전 예약을 검사합니다.
+`build.noindex/FET1176_artefacts/Release/` 아래 AU, VST3, Standalone 폴더에 각 번들이 생성됩니다. 빌드는 설치된 번들을 교체하지 않습니다. CTest의 dynamics, sidechain, presets, external, versioning은 DSP, 검출 필터, 상태 복원, 외부 입력, 버전 예약을 검사합니다. notices는 [외부 구성 요소](../THIRD_PARTY_NOTICES.md) 17개의 이름과 버전, SDK의 라이선스 원문과 세 번들의 고지 파일을 대조합니다.
 
 로그인한 macOS GUI 세션에서 에디터와 VST3를 추가로 검사합니다.
 

@@ -22,12 +22,19 @@ juce_add_plugin(FET1176
 target_sources(FET1176 PRIVATE Source/Processor.cpp Source/Editor.cpp)
 target_compile_definitions(FET1176 PUBLIC JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
 target_link_libraries(FET1176 PRIVATE MintRackArt juce::juce_audio_utils juce::juce_recommended_config_flags)
+set(product_notices
+    "${CMAKE_SOURCE_DIR}/LICENSE"
+    "${CMAKE_SOURCE_DIR}/packaging/resources/THIRD-PARTY-LICENSES.txt"
+    "${CMAKE_SOURCE_DIR}/packaging/resources/AGPL-3.0.txt")
+set(juce_notice "${CMAKE_SOURCE_DIR}/vendor/JUCE-9.0.5/LICENSE.md")
 foreach(t FET1176_AU FET1176_VST3 FET1176_Standalone)
+    set_property(TARGET ${t} APPEND PROPERTY LINK_DEPENDS ${product_notices} "${juce_notice}")
     add_custom_command(TARGET ${t} POST_BUILD
         COMMAND /usr/bin/lipo "$<TARGET_FILE:${t}>" -verify_arch arm64
         COMMAND /usr/bin/lipo "$<TARGET_FILE:${t}>" -verify_arch x86_64
         COMMAND "${CMAKE_COMMAND}" -E make_directory "$<TARGET_BUNDLE_DIR:${t}>/Contents/Resources"
-        COMMAND "${CMAKE_COMMAND}" -E copy_if_different "${CMAKE_SOURCE_DIR}/vendor/JUCE-9.0.5/LICENSE.md" "$<TARGET_BUNDLE_DIR:${t}>/Contents/Resources/JUCE-LICENSE.md"
+        COMMAND "${CMAKE_COMMAND}" -E copy_if_different ${product_notices} "$<TARGET_BUNDLE_DIR:${t}>/Contents/Resources"
+        COMMAND "${CMAKE_COMMAND}" -E copy_if_different "${juce_notice}" "$<TARGET_BUNDLE_DIR:${t}>/Contents/Resources/JUCE-LICENSE.md"
         COMMAND /usr/bin/codesign --force --sign - --timestamp=none "$<TARGET_BUNDLE_DIR:${t}>"
         COMMAND /usr/bin/codesign --verify --deep --strict "$<TARGET_BUNDLE_DIR:${t}>" VERBATIM)
 endforeach()
@@ -36,6 +43,8 @@ target_sources(HostCheck PRIVATE tests/Host.cpp)
 target_compile_definitions(HostCheck PRIVATE JUCE_PLUGINHOST_VST3=1 JUCE_PLUGINHOST_AU=1 JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0)
 target_link_libraries(HostCheck PRIVATE juce::juce_audio_utils)
 enable_testing()
+add_test(NAME notices COMMAND "${Python3_EXECUTABLE}" "${CMAKE_SOURCE_DIR}/tests/test_notices.py"
+    "$<TARGET_BUNDLE_DIR:FET1176_AU>" "$<TARGET_BUNDLE_DIR:FET1176_VST3>" "$<TARGET_BUNDLE_DIR:FET1176_Standalone>")
 add_executable(DspCheck tests/Dsp.cpp)
 add_test(NAME dynamics COMMAND DspCheck)
 add_executable(SidechainCheck tests/Sidechain.cpp)

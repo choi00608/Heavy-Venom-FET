@@ -5,7 +5,7 @@ file(GLOB_RECURSE version_inputs CONFIGURE_DEPENDS
     "${CMAKE_SOURCE_DIR}/assets/*" "${CMAKE_SOURCE_DIR}/packaging/resources/*"
     "${CMAKE_SOURCE_DIR}/vendor/*")
 set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS
-    ${version_inputs} "${CMAKE_SOURCE_DIR}/scripts/versioning.py"
+    ${version_inputs} "${CMAKE_SOURCE_DIR}/LICENSE" "${CMAKE_SOURCE_DIR}/scripts/versioning.py"
     "${CMAKE_SOURCE_DIR}/scripts/package.py" "${CMAKE_SOURCE_DIR}/version.json")
 execute_process(COMMAND "${Python3_EXECUTABLE}" "${CMAKE_SOURCE_DIR}/scripts/versioning.py"
     OUTPUT_VARIABLE state OUTPUT_STRIP_TRAILING_WHITESPACE COMMAND_ERROR_IS_FATAL ANY)

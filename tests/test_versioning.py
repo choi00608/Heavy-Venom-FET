@@ -18,6 +18,7 @@ class SharedVersionTests(unittest.TestCase):
         (self.root / "Source").mkdir()
         (self.root / "Source/Plugin.cpp").write_text("first source")
         (self.root / "CMakeLists.txt").write_text("project fixture")
+        (self.root / "LICENSE").write_text("licence fixture")
         (self.root / "scripts").mkdir()
         for name in ("versioning.py", "package.py"):
             (self.root / "scripts" / name).write_text("script fixture")
@@ -43,6 +44,15 @@ class SharedVersionTests(unittest.TestCase):
         self.assertEqual(second["version"], "0.1.2")
         self.assertNotEqual(second["fingerprint"], first["fingerprint"])
         self.assertEqual(self.prepare(), second)
+
+    def test_bundled_licences_are_build_inputs(self):
+        self.prepare()
+        (self.root / "LICENSE").write_text("updated licence")
+        self.assertEqual(self.prepare()["version"], "0.1.2")
+        resources = self.root / "packaging/resources"
+        resources.mkdir(parents=True)
+        (resources / "THIRD-PARTY-LICENSES.txt").write_text("new notices")
+        self.assertEqual(self.prepare()["version"], "0.1.3")
 
     def test_parallel_configurations_reserve_once(self):
         with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
