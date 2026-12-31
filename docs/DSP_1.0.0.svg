@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="655" viewBox="0 0 1100 655">
+<title>Heavy Venom FET · static level, transient and recovery measurements</title>
+<rect width="1100" height="655" fill="#172027"/>
+<style>text{font:16px Helvetica,Arial,sans-serif;font-variant-numeric:tabular-nums}</style>
+<text x="32" y="41" text-anchor="start" style="font-size:23px" fill="#ffb45e">Heavy Venom FET   /   DSP    1.0.0</text>
+<text x="1065" y="41" text-anchor="end" style="font-size:16px" fill="#a9d8da">48 kHz    ·    Attack 4    ·    Release 5    ·    4×</text>
+<path d="M30,63 L1070,63" stroke="#475862" stroke-width="1"/>
+<text x="40" y="105" text-anchor="start" style="font-size:20px" fill="#f6f0df">Output vs input</text>
+<text x="541" y="105" text-anchor="start" style="font-size:16px" fill="#f6f0df">Ratio</text>
+<text x="720" y="105" text-anchor="end" style="font-size:16px" fill="#f6f0df">Peak¹</text>
+<text x="783" y="105" text-anchor="start" style="font-size:16px" fill="#f6f0df">Recovery²</text>
+<text x="1062" y="105" text-anchor="end" style="font-size:16px" fill="#f6f0df">ms</text>
+<path d="M72,139 L72,559" stroke="#33414b" stroke-width="1"/>
+<path d="M72,559 L492,559" stroke="#33414b" stroke-width="1"/>
+<text x="72" y="583" text-anchor="middle" style="font-size:14px" fill="#a9d8da">-36</text>
+<text x="57" y="564" text-anchor="end" style="font-size:14px" fill="#a9d8da">-36</text>
+<path d="M156,139 L156,559" stroke="#33414b" stroke-width="1"/>
+<path d="M72,475 L492,475" stroke="#33414b" stroke-width="1"/>
+<text x="156" y="583" text-anchor="middle" style="font-size:14px" fill="#a9d8da">-30</text>
+<text x="57" y="480" text-anchor="end" style="font-size:14px" fill="#a9d8da">-30</text>
+<path d="M240,139 L240,559" stroke="#33414b" stroke-width="1"/>
+<path d="M72,391 L492,391" stroke="#33414b" stroke-width="1"/>
+<text x="240" y="583" text-anchor="middle" style="font-size:14px" fill="#a9d8da">-24</text>
+<text x="57" y="396" text-anchor="end" style="font-size:14px" fill="#a9d8da">-24</text>
+<path d="M324,139 L324,559" stroke="#33414b" stroke-width="1"/>
+<path d="M72,307 L492,307" stroke="#33414b" stroke-width="1"/>
+<text x="324" y="583" text-anchor="middle" style="font-size:14px" fill="#a9d8da">-18</text>
+<text x="57" y="312" text-anchor="end" style="font-size:14px" fill="#a9d8da">-18</text>
+<path d="M408,139 L408,559" stroke="#33414b" stroke-width="1"/>
+<path d="M72,223 L492,223" stroke="#33414b" stroke-width="1"/>
+<text x="408" y="583" text-anchor="middle" style="font-size:14px" fill="#a9d8da">-12</text>
+<text x="57" y="228" text-anchor="end" style="font-size:14px" fill="#a9d8da">-12</text>
+<path d="M492,139 L492,559" stroke="#33414b" stroke-width="1"/>
+<path d="M72,139 L492,139" stroke="#33414b" stroke-width="1"/>
+<text x="492" y="583" text-anchor="middle" style="font-size:14px" fill="#a9d8da">-6</text>
+<text x="57" y="144" text-anchor="end" style="font-size:14px" fill="#a9d8da">-6</text>
+<path d="M72,559 L492,139" stroke="#5c6871" stroke-width="1"/>
+<polyline points="72,559.03 156,475.03 240,395.65 324,342.39 408,299.87 492,258.06" stroke="#a9d8da" fill="none" stroke-width="2.6"/>
+<path d="M519,140 L533,140" stroke="#a9d8da" stroke-width="3"/>
+<text x="541" y="145" text-anchor="start" style="font-size:16px" fill="#a9d8da">2:1</text>
+<text x="720" y="145" text-anchor="end" style="font-size:16px" fill="#f6f0df">-15.13</text>
+<path d="M780,140 L1001.0,140" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,140 L964.6,140" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="145" text-anchor="end" style="font-size:16px" fill="#f6f0df">850</text>
+<polyline points="72,559.03 156,475.03 240,396.19 324,361.25 408,338.19 492,317.19" stroke="#a0adff" fill="none" stroke-width="2.6"/>
+<path d="M519,180 L533,180" stroke="#a0adff" stroke-width="3"/>
+<text x="541" y="185" text-anchor="start" style="font-size:16px" fill="#a0adff">4:1</text>
+<text x="720" y="185" text-anchor="end" style="font-size:16px" fill="#f6f0df">-16.42</text>
+<path d="M780,180 L1001.0,180" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,180 L965.12,180" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="185" text-anchor="end" style="font-size:16px" fill="#f6f0df">850</text>
+<polyline points="72,559.03 156,475.03 240,391.06 324,345.12 408,332.86 492,322.27" stroke="#cc93ea" fill="none" stroke-width="2.6"/>
+<path d="M519,220 L533,220" stroke="#cc93ea" stroke-width="3"/>
+<text x="541" y="225" text-anchor="start" style="font-size:16px" fill="#cc93ea">8:1</text>
+<text x="720" y="225" text-anchor="end" style="font-size:16px" fill="#f6f0df">-15.80</text>
+<path d="M780,220 L1001.26,220" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,220 L964.86,220" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="225" text-anchor="end" style="font-size:16px" fill="#f6f0df">851</text>
+<polyline points="72,559.03 156,475.03 240,391.06 324,333.99 408,325.33 492,318.21" stroke="#f6d489" fill="none" stroke-width="2.6"/>
+<path d="M519,260 L533,260" stroke="#f6d489" stroke-width="3"/>
+<text x="541" y="265" text-anchor="start" style="font-size:16px" fill="#f6d489">12:1</text>
+<text x="720" y="265" text-anchor="end" style="font-size:16px" fill="#f6f0df">-15.77</text>
+<path d="M780,260 L1001.26,260" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,260 L964.86,260" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="265" text-anchor="end" style="font-size:16px" fill="#f6f0df">851</text>
+<polyline points="72,559.03 156,475.03 240,391.06 324,310.28 408,302.51 492,298.14" stroke="#82c792" fill="none" stroke-width="2.6"/>
+<path d="M519,300 L533,300" stroke="#82c792" stroke-width="3"/>
+<text x="541" y="305" text-anchor="start" style="font-size:16px" fill="#82c792">20:1</text>
+<text x="720" y="305" text-anchor="end" style="font-size:16px" fill="#f6f0df">-14.70</text>
+<path d="M780,300 L1000.74,300" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,300 L964.6,300" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="305" text-anchor="end" style="font-size:16px" fill="#f6f0df">849</text>
+<text x="541" y="345" text-anchor="start" style="font-size:16px" fill="#9dabb6">4+8</text>
+<text x="720" y="345" text-anchor="end" style="font-size:16px" fill="#f6f0df">-18.70</text>
+<path d="M780,340 L976.8199999999999,340" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,340 L941.2,340" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="345" text-anchor="end" style="font-size:16px" fill="#f6f0df">757</text>
+<text x="541" y="385" text-anchor="start" style="font-size:16px" fill="#9dabb6">8+12</text>
+<text x="720" y="385" text-anchor="end" style="font-size:16px" fill="#f6f0df">-17.36</text>
+<path d="M780,380 L968.76,380" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,380 L932.88,380" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="385" text-anchor="end" style="font-size:16px" fill="#f6f0df">726</text>
+<text x="541" y="425" text-anchor="start" style="font-size:16px" fill="#9dabb6">12+20</text>
+<text x="720" y="425" text-anchor="end" style="font-size:16px" fill="#f6f0df">-16.79</text>
+<path d="M780,420 L960.44,420" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,420 L924.8199999999999,420" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="425" text-anchor="end" style="font-size:16px" fill="#f6f0df">694</text>
+<text x="541" y="465" text-anchor="start" style="font-size:16px" fill="#9dabb6">4+8+12</text>
+<text x="720" y="465" text-anchor="end" style="font-size:16px" fill="#f6f0df">-19.11</text>
+<path d="M780,460 L964.86,460" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,460 L928.98,460" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="465" text-anchor="end" style="font-size:16px" fill="#f6f0df">711</text>
+<text x="541" y="505" text-anchor="start" style="font-size:16px" fill="#9dabb6">8+12+20</text>
+<text x="720" y="505" text-anchor="end" style="font-size:16px" fill="#f6f0df">-17.64</text>
+<path d="M780,500 L952.38,500" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,500 L917.02,500" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="505" text-anchor="end" style="font-size:16px" fill="#f6f0df">663</text>
+<polyline points="72,559.04 156,475.10 240,437.76 324,434.29 408,430.47 492,421.16" stroke="#ffb45e" fill="none" stroke-width="2.6"/>
+<path d="M519,540 L533,540" stroke="#ffb45e" stroke-width="3"/>
+<text x="541" y="545" text-anchor="start" style="font-size:16px" fill="#ffb45e">All</text>
+<text x="720" y="545" text-anchor="end" style="font-size:16px" fill="#f6f0df">-13.81</text>
+<path d="M780,540 L901.6800000000001,540" stroke="#ffb45e" stroke-width="11"/>
+<path d="M780,540 L864.76,540" stroke="#a9d8da" stroke-width="11"/>
+<text x="1063" y="545" text-anchor="end" style="font-size:16px" fill="#f6f0df">468</text>
+<text x="72" y="624" text-anchor="start" style="font-size:16px" fill="#a9d8da">Input / output in dBFS     ·     1 kHz</text>
+<text x="518" y="596" text-anchor="start" style="font-size:16px" fill="#f6f0df">¹ First 1 ms, −12 dBFS step</text>
+<text x="518" y="624" text-anchor="start" style="font-size:16px" fill="#f6f0df">² Gain loss 6 dB</text>
+<text x="690" y="624" text-anchor="start" style="font-size:16px" fill="#a9d8da">10 ms burst</text>
+<text x="842" y="624" text-anchor="start" style="font-size:16px" fill="#ffb45e">2 s burst</text>
+</svg>
