@@ -4,11 +4,11 @@
 
 1176 스타일의 모노·스테레오 FET 컴프레서입니다.
 
-**v1.0.2 · macOS 12 이상 · Apple Silicon / Intel · AU / VST3 / Standalone**
+**v1.0.3 · macOS 12 이상 · Apple Silicon / Intel · AU / VST3 / Standalone**
 
-[전체 설치용 PKG](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.2/HeavyVenomFET-1.0.2-macOS-Universal.pkg) · [개별 설치용 tar.gz](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.2/HeavyVenomFET-1.0.2-macOS-Universal.tar.gz) · [SHA-256](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.2/SHA256SUMS.txt) · [설치 안내](docs/installation.md)
+[전체 설치용 PKG](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.3/HeavyVenomFET-1.0.3-macOS-Universal.pkg) · [개별 설치용 tar.gz](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.3/HeavyVenomFET-1.0.3-macOS-Universal.tar.gz) · [SHA-256](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.3/SHA256SUMS.txt) · [설치 안내](docs/installation.md)
 
-[![Heavy Venom FET 1.0.2 기본 화면](docs/images/overview.png)](docs/images/retina.png)
+[![Heavy Venom FET 1.0.3 기본 화면](docs/images/overview.png)](docs/images/retina.png)
 
 ## 기능
 

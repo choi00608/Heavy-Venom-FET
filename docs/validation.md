@@ -2,6 +2,14 @@
 
 [설명서](user-guide.md) · [빌드와 재검사](development.md) · [DSP 측정 CSV](DSP_1.0.0.csv) · [SC HPF 측정 CSV](SC_HPF_1.0.0.csv)
 
+## 1.0.3 빌드 · Standalone 앱 아이콘
+
+- 기존 빌드와 별도 소스 사본에서 각각 CTest 6개, Preview 조작·복원 검사와 VST3 HostCheck를 통과했습니다. DSP와 사이드체인 HPF 측정 CSV는 1.0.0 기준 파일과 바이트 단위로 일치했습니다.
+- 설치한 AU의 버전이 1.0.3으로 등록됐고 `auval -v aufx Fet7 Wsst`를 통과했습니다. 설치한 AU와 VST3 모두 HostCheck에서 사이드체인 입력 조합 6개, 자동화, 상태 복원, 지연과 에디터를 확인했습니다.
+- macOS가 Standalone 앱에 새 HVF 아이콘을 표시하는지 확인했습니다. 두 빌드에서 생성한 ICNS가 일치하며, 16~1024픽셀의 일반 및 Retina 이미지 10종을 포함합니다.
+- PKG와 tar.gz에서 추출한 세 번들이 빌드 결과와 일치했습니다. arm64와 x86_64, ad-hoc 서명, 라이선스 고지 파일 4개를 확인했습니다.
+- 이번 버전에서 Logic Pro 바운스, Standalone 실시간 입출력과 Intel 실기 검사는 다시 실행하지 않았습니다.
+
 ## 1.0.2 빌드 · 라이선스 고지
 
 - JUCE 9.0.5의 13개 모듈에서 사용한 소스와 헤더 2,324개를 컴파일 의존성 목록으로 확인했습니다. JUCE의 SPDX 목록과 대조한 외부 구성 요소 17개와 하위 코드의 고지는 [라이선스 문서](../THIRD_PARTY_NOTICES.md)에 정리했습니다. 두 아키텍처에서 확인한 동적 링크 대상 27개는 모두 macOS 시스템 라이브러리입니다.

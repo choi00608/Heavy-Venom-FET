@@ -27,6 +27,8 @@ sh scripts/setup_juce.sh /path/to/JUCE-9.0.5.tar.gz
 
 `build.noindex/FET1176_artefacts/Release/` 아래 AU, VST3, Standalone 폴더에 각 번들이 생성됩니다. 빌드는 설치된 번들을 교체하지 않습니다. CTest의 dynamics, sidechain, presets, external, versioning은 DSP, 검출 필터, 상태 복원, 외부 입력, 버전 예약을 검사합니다. notices는 [외부 구성 요소](../THIRD_PARTY_NOTICES.md) 17개의 이름과 버전, SDK의 라이선스 원문과 세 번들의 고지 파일을 대조합니다.
 
+Standalone 빌드는 [앱 아이콘 원본](../assets/HeavyVenomFETIcon.png)을 `sips`와 `iconutil`로 변환합니다. [아이콘 빌드 설정](../cmake/StandaloneIcon.cmake)은 16, 32, 128, 256, 512포인트의 일반 및 Retina 이미지를 `AppIcon.icns`에 묶어 앱 서명 전에 포함합니다. AU와 VST3에는 이 리소스를 추가하지 않습니다.
+
 로그인한 macOS GUI 세션에서 에디터와 VST3를 추가로 검사합니다.
 
 ```sh

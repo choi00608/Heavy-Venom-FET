@@ -19,6 +19,10 @@ juce_add_plugin(FET1176
     VST3_CATEGORIES Fx Dynamics COPY_PLUGIN_AFTER_BUILD FALSE
     MICROPHONE_PERMISSION_ENABLED TRUE
     MICROPHONE_PERMISSION_TEXT "${PRODUCT_TITLE} processes the live input of your audio interface.")
+if(CMAKE_SYSTEM_NAME STREQUAL "Darwin")
+    include(cmake/StandaloneIcon.cmake)
+    add_standalone_icon(FET1176_Standalone "${CMAKE_CURRENT_SOURCE_DIR}/assets/HeavyVenomFETIcon.png")
+endif()
 target_sources(FET1176 PRIVATE Source/Processor.cpp Source/Editor.cpp)
 target_compile_definitions(FET1176 PUBLIC JUCE_WEB_BROWSER=0 JUCE_USE_CURL=0 JUCE_VST3_CAN_REPLACE_VST2=0)
 target_link_libraries(FET1176 PRIVATE MintRackArt juce::juce_audio_utils juce::juce_recommended_config_flags)

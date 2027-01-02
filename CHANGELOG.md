@@ -2,6 +2,10 @@
 
 [한국어](README.md) · [English](README.en.md) · [검증 결과](docs/validation.md)
 
+## 1.0.3
+
+- macOS Standalone 앱에 민트색 V와 은색 H·F로 구성한 [앱 아이콘](assets/HeavyVenomFETIcon.png)을 적용했습니다. 오디오 처리, 파라미터와 프리셋 형식은 1.0.2와 같습니다.
+
 ## 1.0.2
 
 - 세 형식에 VST3 SDK, AudioUnitSDK 등 외부 구성 요소 17개와 하위 코드의 [라이선스 고지](THIRD_PARTY_NOTICES.md)를 포함했습니다. 1.0.0과 신호 처리, 파라미터, 프리셋 형식이 같습니다.

@@ -4,11 +4,11 @@
 
 An 1176-style FET compressor for mono and stereo tracks.
 
-**v1.0.2 · macOS 12 or later · Apple Silicon / Intel · AU / VST3 / Standalone**
+**v1.0.3 · macOS 12 or later · Apple Silicon / Intel · AU / VST3 / Standalone**
 
-[System-wide installer (.pkg)](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.2/HeavyVenomFET-1.0.2-macOS-Universal.pkg) · [Individual formats (.tar.gz)](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.2/HeavyVenomFET-1.0.2-macOS-Universal.tar.gz) · [SHA-256](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.2/SHA256SUMS.txt) · [Installation](docs/installation.md#installation-in-english)
+[System-wide installer (.pkg)](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.3/HeavyVenomFET-1.0.3-macOS-Universal.pkg) · [Individual formats (.tar.gz)](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.3/HeavyVenomFET-1.0.3-macOS-Universal.tar.gz) · [SHA-256](https://github.com/choi00608/Heavy-Venom-FET/releases/download/v1.0.3/SHA256SUMS.txt) · [Installation](docs/installation.md#installation-in-english)
 
-[![Heavy Venom FET 1.0.2](docs/images/overview.png)](docs/images/retina.png)
+[![Heavy Venom FET 1.0.3](docs/images/overview.png)](docs/images/retina.png)
 
 ## Features
 
